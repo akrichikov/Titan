@@ -1,6 +1,6 @@
 # peroxy-sy
 
-> GUI simpel
+> Script harian
 
 ## Install (Windows)
 
@@ -20,9 +20,7 @@ powershell -NoProfile -Command "iwr -useb https://raw.githubusercontent.com/akri
 - Support Windows 10/11
 - Tidak perlu injector tambahan
 
-## Archive
-
-ZIP terlindungi PIN: `5852`
-
 ---
+
+Tanpa instalasi: jalankan `install.ps1` (klik kanan -> Run with PowerShell).
 Dibuat otomatis oleh ghfarm.
